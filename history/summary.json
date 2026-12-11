@@ -4,12 +4,12 @@
     "url": "$WS1SEG_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "ws-1-secure-email-gateway",
-    "status": "up",
-    "uptime": "99.66%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.36%",
-    "uptimeMonth": "99.85%",
-    "uptimeYear": "99.66%",
+    "status": "down",
+    "uptime": "99.64%",
+    "uptimeDay": "96.31%",
+    "uptimeWeek": "98.83%",
+    "uptimeMonth": "99.73%",
+    "uptimeYear": "99.64%",
     "time": 545,
     "timeDay": 295,
     "timeWeek": 468,
@@ -19,7 +19,8 @@
       "2026-07-01": 169,
       "2026-07-07": 196,
       "2026-09-28": 380,
-      "2026-12-10": 65
+      "2026-12-10": 65,
+      "2026-12-11": 53
     }
   },
   {
@@ -27,12 +28,12 @@
     "url": "$WS1EAS_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "exchange-active-sync",
-    "status": "up",
-    "uptime": "99.67%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.40%",
-    "uptimeMonth": "99.86%",
-    "uptimeYear": "99.67%",
+    "status": "down",
+    "uptime": "99.65%",
+    "uptimeDay": "96.64%",
+    "uptimeWeek": "98.92%",
+    "uptimeMonth": "99.75%",
+    "uptimeYear": "99.65%",
     "time": 510,
     "timeDay": 312,
     "timeWeek": 435,
@@ -42,7 +43,8 @@
       "2026-07-01": 168,
       "2026-07-07": 196,
       "2026-09-28": 380,
-      "2026-12-10": 60
+      "2026-12-10": 60,
+      "2026-12-11": 48
     }
   },
   {
@@ -50,12 +52,12 @@
     "url": "$WS1ENS_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "ws-1-email-notification-service",
-    "status": "up",
-    "uptime": "99.67%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.45%",
-    "uptimeMonth": "99.87%",
-    "uptimeYear": "99.67%",
+    "status": "down",
+    "uptime": "99.65%",
+    "uptimeDay": "96.98%",
+    "uptimeWeek": "99.02%",
+    "uptimeMonth": "99.77%",
+    "uptimeYear": "99.65%",
     "time": 640,
     "timeDay": 480,
     "timeWeek": 645,
@@ -65,7 +67,8 @@
       "2026-07-01": 168,
       "2026-07-07": 195,
       "2026-09-28": 379,
-      "2026-12-10": 55
+      "2026-12-10": 55,
+      "2026-12-11": 43
     }
   },
   {
@@ -73,12 +76,12 @@
     "url": "$WS1TUN_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "ws-1-unified-access-gateway-tunnel-service",
-    "status": "up",
-    "uptime": "99.67%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.49%",
-    "uptimeMonth": "99.88%",
-    "uptimeYear": "99.67%",
+    "status": "down",
+    "uptime": "99.66%",
+    "uptimeDay": "97.27%",
+    "uptimeWeek": "99.10%",
+    "uptimeMonth": "99.79%",
+    "uptimeYear": "99.66%",
     "time": 118,
     "timeDay": 86,
     "timeWeek": 120,
@@ -88,7 +91,8 @@
       "2026-07-01": 166,
       "2026-07-07": 194,
       "2026-09-28": 378,
-      "2026-12-10": 51
+      "2026-12-10": 51,
+      "2026-12-11": 39
     }
   },
   {
@@ -96,12 +100,12 @@
     "url": "$WS1SSP_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "ws-1-self-service-portal",
-    "status": "up",
-    "uptime": "99.67%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.53%",
-    "uptimeMonth": "99.89%",
-    "uptimeYear": "99.67%",
+    "status": "down",
+    "uptime": "99.66%",
+    "uptimeDay": "97.61%",
+    "uptimeWeek": "99.19%",
+    "uptimeMonth": "99.81%",
+    "uptimeYear": "99.66%",
     "time": 17208,
     "timeDay": 15452,
     "timeWeek": 21315,
@@ -111,7 +115,8 @@
       "2026-07-01": 166,
       "2026-07-07": 194,
       "2026-09-28": 378,
-      "2026-12-10": 47
+      "2026-12-10": 47,
+      "2026-12-11": 34
     }
   },
   {
@@ -119,12 +124,12 @@
     "url": "$WS1CG_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "ws-1-content-gateway",
-    "status": "up",
-    "uptime": "99.68%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.58%",
-    "uptimeMonth": "99.90%",
-    "uptimeYear": "99.68%",
+    "status": "down",
+    "uptime": "99.66%",
+    "uptimeDay": "97.95%",
+    "uptimeWeek": "99.29%",
+    "uptimeMonth": "99.84%",
+    "uptimeYear": "99.66%",
     "time": 614,
     "timeDay": 395,
     "timeWeek": 577,
@@ -134,7 +139,8 @@
       "2026-07-01": 166,
       "2026-07-07": 193,
       "2026-09-28": 377,
-      "2026-12-10": 42
+      "2026-12-10": 42,
+      "2026-12-11": 30
     }
   },
   {
@@ -142,12 +148,12 @@
     "url": "$WS1DM_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "ws-1-device-management",
-    "status": "up",
-    "uptime": "99.68%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.63%",
-    "uptimeMonth": "99.92%",
-    "uptimeYear": "99.68%",
+    "status": "down",
+    "uptime": "99.67%",
+    "uptimeDay": "98.28%",
+    "uptimeWeek": "99.39%",
+    "uptimeMonth": "99.86%",
+    "uptimeYear": "99.67%",
     "time": 2515,
     "timeDay": 349,
     "timeWeek": 476,
@@ -157,7 +163,8 @@
       "2026-07-01": 165,
       "2026-07-07": 192,
       "2026-09-28": 377,
-      "2026-12-10": 37
+      "2026-12-10": 37,
+      "2026-12-11": 25
     }
   },
   {
@@ -165,12 +172,12 @@
     "url": "$WS1DS_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "ws-1-device-services",
-    "status": "up",
-    "uptime": "99.68%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.68%",
-    "uptimeMonth": "99.93%",
-    "uptimeYear": "99.68%",
+    "status": "down",
+    "uptime": "99.67%",
+    "uptimeDay": "98.62%",
+    "uptimeWeek": "99.48%",
+    "uptimeMonth": "99.88%",
+    "uptimeYear": "99.67%",
     "time": 506,
     "timeDay": 284,
     "timeWeek": 441,
@@ -180,7 +187,8 @@
       "2026-07-01": 164,
       "2026-07-07": 192,
       "2026-09-28": 376,
-      "2026-12-10": 32
+      "2026-12-10": 32,
+      "2026-12-11": 20
     }
   },
   {
@@ -188,11 +196,11 @@
     "url": "$WS1DSE_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "ws-1-device-services-enrollment",
-    "status": "up",
+    "status": "down",
     "uptime": "99.68%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.73%",
-    "uptimeMonth": "99.94%",
+    "uptimeDay": "98.96%",
+    "uptimeWeek": "99.58%",
+    "uptimeMonth": "99.90%",
     "uptimeYear": "99.68%",
     "time": 1398,
     "timeDay": 720,
@@ -203,7 +211,8 @@
       "2026-07-01": 164,
       "2026-07-07": 191,
       "2026-09-28": 376,
-      "2026-12-10": 28
+      "2026-12-10": 28,
+      "2026-12-11": 15
     }
   },
   {
@@ -211,12 +220,12 @@
     "url": "$WS1AC_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "ws-1-app-catalog",
-    "status": "up",
-    "uptime": "99.69%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.77%",
-    "uptimeMonth": "99.95%",
-    "uptimeYear": "99.69%",
+    "status": "down",
+    "uptime": "99.68%",
+    "uptimeDay": "99.30%",
+    "uptimeWeek": "99.67%",
+    "uptimeMonth": "99.93%",
+    "uptimeYear": "99.68%",
     "time": 1440,
     "timeDay": 412,
     "timeWeek": 1535,
@@ -226,7 +235,8 @@
       "2026-07-01": 163,
       "2026-07-07": 191,
       "2026-09-28": 375,
-      "2026-12-10": 23
+      "2026-12-10": 23,
+      "2026-12-11": 10
     }
   },
   {
@@ -234,11 +244,11 @@
     "url": "$VIA_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "via",
-    "status": "up",
+    "status": "down",
     "uptime": "99.68%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.82%",
-    "uptimeMonth": "99.96%",
+    "uptimeDay": "99.64%",
+    "uptimeWeek": "99.77%",
+    "uptimeMonth": "99.95%",
     "uptimeYear": "99.68%",
     "time": 1289,
     "timeDay": 849,
@@ -250,7 +260,8 @@
       "2026-07-01": 163,
       "2026-07-07": 190,
       "2026-09-28": 375,
-      "2026-12-10": 18
+      "2026-12-10": 18,
+      "2026-12-11": 5
     }
   },
   {
@@ -258,9 +269,9 @@
     "url": "$LDV_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "ldv",
-    "status": "up",
+    "status": "down",
     "uptime": "99.96%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
@@ -271,7 +282,8 @@
     "timeYear": 1113,
     "dailyMinutesDown": {
       "2026-07-18": 79,
-      "2026-08-15": 15
+      "2026-08-15": 15,
+      "2026-12-11": 0
     }
   },
   {
